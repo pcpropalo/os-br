@@ -44,7 +44,7 @@ ones separately:
 
 Required:
 
-- `python` with PyGObject (GTK 3 and PangoCairo)
+- `gtk3`, `pango`, `python`, `python-cairo`, `python-gobject`
 - `gdk-pixbuf2` with loaders for the image formats inside the book
   (PNG/JPEG/…; SVG via `librsvg`)
 
