@@ -50,8 +50,8 @@ Required:
 
 #### Usage / Options
 
-```
-os-br.py [book]
+```shell
+os-br.py /path/to/book
 ```
 
 #### Desktop integration
