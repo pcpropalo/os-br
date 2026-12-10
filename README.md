@@ -29,9 +29,10 @@ required.
 
 #### Run
 ```shell
+cd /tmp
 curl -O https://raw.githubusercontent.com/pcpropalo/os-br/main/os-br.py
 chmod +x os-br.py
-./os-br.py /path/book.fb2
+./os-br.py
 ```
 Pass a book file on the command line. Run without one to reopen the last
 book where you left off, or open another file from the menu.
